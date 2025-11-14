@@ -8,7 +8,7 @@ A lightweight, real-time object detector for “helmet” vs “no_helmet” bui
 
 ### Model
 
-Model is available on [HuggingFace](iam-tsr/yolov8n-helmet-detection)
+Model is available on [HuggingFace](https://huggingface.co/iam-tsr/yolov8n-helmet-detection)
 
 ### Usage
 Download model manually in machine
@@ -27,6 +27,6 @@ result_many = model.predict(
 ```
 
 ### Contributor
-- @sainiharshit322
-- @Anshchauhanhub
-- @iam-tsr
+- [Ansh Chauhan](https://github.com/Anshchauhanhub)
+- [Harshit Saini](https://github.com/sainiharshit322)
+- [Tushar Soni](https://github.com/iam-tsr)
