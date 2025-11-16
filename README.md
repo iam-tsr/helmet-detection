@@ -8,19 +8,23 @@ A lightweight, real-time object detector for “helmet” vs “no_helmet” bui
 
 ### Model
 
-Model is available on [HuggingFace](https://huggingface.co/iam-tsr/yolov8n-helmet-detection)
+Model repository - [HuggingFace](https://huggingface.co/iam-tsr/yolov8n-helmet-detection)
 
 ### Usage
-Download model manually in machine
 
 ```bash
 from ultralytics import YOLO
+from huggingface_hub import hf_hub_download
+
+repo_id = "iam-tsr/yolov8n-helmet-detection"
+filename = "best.pt"
 
 # Load downloaded model
-model = YOLO("best.pt")
+model = YOLO(filename)
 
+# Run inference
 result_many = model.predict(
-    source="image.jpg",
+    source="images/image.png",
     save=False,
     show=True,
 )
