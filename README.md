@@ -1,7 +1,7 @@
 ## Helmet Detection with YOLOv8n
 
 <p align="center">
-    <img src="image/image1.jpg" width=500>
+    <img src="images/thumbnail.jpg" width=500>
 </p>
 
 A lightweight, real-time object detector for “helmet” vs “no_helmet” built with Ultralytics YOLOv8n. The model is fine-tuned, and evaluated with the result of 90% accuracy.
